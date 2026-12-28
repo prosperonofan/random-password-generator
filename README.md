@@ -1,4 +1,4 @@
-# Random Password Generator
+# random password generator
 
 A simple Python-based password generator that creates random passwords using Python's `secrets` module. Users can specify their preferred password length, and the program generates a password using a selected character set.
 
