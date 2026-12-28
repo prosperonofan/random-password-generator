@@ -16,9 +16,9 @@ This repository contains three implementations:
 
 | File | Description |
 |---|---|
-| `ran_pass_gen.py` | Generates passwords using a manually defined character set. |
-| `random_password_generator.py` | Another implementation using the same manually defined character set. |
-| `random_password_generator_2.py` | Generates passwords using Python's `string.printable` character set. |
+| `src/ran_pass_gen.py` | Generates passwords using a manually defined character set. |
+| `src/random_password_generator.py` | Another implementation using the same manually defined character set. |
+| `src/random_password_generator_2.py` | Generates passwords using Python's `string.printable` character set. |
 
 **Note:** The third implementation includes whitespace and control characters, which may make some generated passwords inconvenient to use.
 
@@ -45,20 +45,16 @@ cd Random-Password-Generator
 
 ### 3. Run a script
 
-For example:
+Choose any of the three implementations:
 
 ```bash
-python random_password_generator.py
+python src/ran_pass_gen.py
 ```
 
-You can also run either of the other implementations:
-
-```bash
-python ran_pass_gen.py
+python src/random_password_generator.py
 ```
 
-```bash
-python random_password_generator_2.py
+python src/random_password_generator_2.py
 ```
 
 ### 4. Generate a password
