@@ -73,13 +73,13 @@ Your password is: [generated password]
 ## Screenshots
 
 ### Implementation 1
-![Implementation 1](screenshots/password-generator.png)
+![Implementation 1](screenshot/password-generator.png)
 
 ### Implementation 2
-![Implementation 2](<screenshots/password-generator (2).png>)
+![Implementation 2](<screenshot/password-generator (2).png>)
 
 ### Implementation 3
-![Implementation 3](<screenshots/password-generator (3).png>)
+![Implementation 3](<screenshot/password-generator (3).png>)
 
 *The generated password will vary each time the program runs.*
 
